@@ -1,0 +1,12 @@
+name: reinventing_the_wheel
+description: Classic command-line tools (ls, tree, find, du, ...) rebuilt from scratch in Dart, one article at a time.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+# Intentionally no runtime dependencies: everything is built on dart:io.
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

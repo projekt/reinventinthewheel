@@ -1,6 +1,8 @@
 # Reinventing the Wheel (in Dart)
 
-Classic command-line tools rebuilt from scratch in Dart — no packages, just `dart:io` —
+> **"Reinventing the wheel"** means wasting time and effort trying to create or figure out something that already exists and works well. People most often use it as advice — *"no need to reinvent the wheel"* — to point out that an existing solution, template or method can simply be reused. But sometimes rebuilding something yourself is actually helpful for learning or explaining a concept, even if it isn't the fastest route.
+
+That is exactly the idea here: classic command-line tools rebuilt from scratch in Dart — no packages, just `dart:io` —
 to understand how they really work. Each tool comes with an article on dev.to.
 
 | # | Tool | What it teaches | Article |
